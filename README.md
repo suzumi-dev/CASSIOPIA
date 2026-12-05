@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-# CASSIOPIA
-=======
-# CASSIOPIA-
->>>>>>> origin/master
+# CASSIOPI
 # 🌸 Bloom
 
 **Safe, silent, and hers.**
@@ -57,31 +53,31 @@ Bloom works in four steps:
 
 | Area | Feature | Prototype Status |
 |---|---|---|
-| **Safety** | Disguised period tracker | **[TO UPDATE]** |
-| | Hidden tap + passcode ("bloom") | |
-| | Duress passcode (opens a harmless fake view) | |
-| | One-tap quick exit | |
-| | Zero-trace design and end-to-end encryption | |
-| | Safe contact settings (she chooses how and when advisers reach her) | |
-| **Evidence** | Hidden evidence vault | |
-| | Timestamps and SHA-256 fingerprints | |
-| | Encrypted cloud backup | |
-| | Pre-clinic evidence preservation guide | |
-| **Guidance** | AI guide in her language | |
-| | Rights and legal information | |
-| **Coordination** | Tell it once, one case ID | |
-| | Consent screen (she decides who sees what) | |
-| | Service finder map with live availability | |
-| | Case tracking and follow-up | |
-| | One-Stop Center fast-track token | |
-| | 72-hour / 120-hour medical countdown | |
-| **Support** | Donor-funded costs (admin side) | |
-| | Link to partner employers | |
-| **Emergency** | One-button alert with live location | |
-| | Loud alarm and accidental-trigger prevention | |
-| **Access** | Amharic, Afaan Oromoo, Tigrinya | |
-| | SMS / USSD access | |
-| | Low-bandwidth and offline mode | |
+| **Safety** | Disguised period tracker |
+| | Hidden tap + passcode ("bloom") |
+| | Duress passcode (opens a harmless fake view) | 
+| | One-tap quick exit |
+| | Zero-trace design and end-to-end encryption |
+| | Safe contact settings (she chooses how and when advisers reach her) |
+| **Evidence** | Hidden evidence vault |
+| | Timestamps and SHA-256 fingerprints |
+| | Encrypted cloud backup | 
+| | Pre-clinic evidence preservation guide |
+| **Guidance** | AI guide in her language |
+| | Rights and legal information |
+| **Coordination** | Tell it once, one case ID |
+| | Consent screen (she decides who sees what) | 
+| | Service finder map with live availability |
+| | Case tracking and follow-up |
+| | One-Stop Center fast-track token |
+| | 72-hour / 120-hour medical countdown |
+| **Support** | Donor-funded costs (admin side) |
+| | Link to partner employers | 
+| **Emergency** | One-button alert with live location |
+| | Loud alarm and accidental-trigger prevention | 
+| **Access** | Amharic, Afaan Oromoo, Tigrinya |
+| | SMS / USSD access | 
+| | Low-bandwidth and offline mode | 
 
 **Status key:** ✅ Working in prototype · 🎭 Simulated for demo · 🗺️ Roadmap
 
@@ -127,7 +123,6 @@ bloom/
 - Alerts to police or responders need **real partnerships**, which are simulated in this demo.
 - Medical, legal, and service information must be **verified by professionals** before real use.
 - Translations need review by native speakers.
-- Parts of the code were written with AI assistance and reviewed by the team. **[Keep or remove, as the team decides.]**
 - Bloom does not replace emergency services. In immediate danger, contact local emergency services.
 
 ## 🗺️ Roadmap
