@@ -1,0 +1,6 @@
+[
+  { "name": "Sample police station, Bole area", "lat": 8.995, "lng": 38.786, "note": "Sample coordinates, not a real station" },
+  { "name": "Sample police station, Piassa area", "lat": 9.035, "lng": 38.752, "note": "Sample coordinates, not a real station" },
+  { "name": "Sample police station, Mercato area", "lat": 9.012, "lng": 38.735, "note": "Sample coordinates, not a real station" },
+  { "name": "Sample police station, Kazanchis area", "lat": 9.017, "lng": 38.770, "note": "Sample coordinates, not a real station" }
+]

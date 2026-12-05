@@ -1,0 +1,8 @@
+[
+  { "name": "Gandhi Memorial Hospital", "type": "Health", "area": "Addis Ababa", "open": true, "note": "One-Stop Center (verify)" },
+  { "name": "Menelik II Hospital", "type": "Health", "area": "Addis Ababa", "open": true, "note": "One-Stop Center (verify)" },
+  { "name": "Tirunesh Beijing Hospital", "type": "Health", "area": "Addis Ababa", "open": false, "note": "One-Stop Center (verify)" },
+  { "name": "Ethiopian Women Lawyers Association", "type": "Legal", "area": "Addis Ababa", "open": true, "note": "Free legal aid (verify)" },
+  { "name": "Sample counseling center", "type": "Counseling", "area": "Addis Ababa", "open": true, "note": "Sample only" },
+  { "name": "Sample safe shelter", "type": "Shelter", "area": "Location kept private", "open": false, "note": "Sample only" }
+]
