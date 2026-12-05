@@ -1,0 +1,9 @@
+{
+  "name": "Bloom – Cycle Tracker",
+  "short_name": "Bloom",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8F4FB",
+  "theme_color": "#B83B74",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
