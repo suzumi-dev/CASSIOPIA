@@ -75,11 +75,9 @@ Bloom works in four steps:
 | | Link to partner employers | 
 | **Emergency** | One-button alert with live location |
 | | Loud alarm and accidental-trigger prevention | 
-| **Access** | Amharic, Afaan Oromoo, Tigrinya |
+| **Access** | Amharic, Afaan Oromoo, Tigrinya,English |
 | | SMS / USSD access | 
 | | Low-bandwidth and offline mode | 
-
-**Status key:** ✅ Working in prototype · 🎭 Simulated for demo · 🗺️ Roadmap
 
 
 ## 🧰 Tech Stack
@@ -136,29 +134,3 @@ bloom/
 ---
 
 *Built for the Women's Tech Innovation Hackathon 2026 ·*
-<<<<<<< HEAD
-=======
-
-
-## AI integration (merged Bloom guide)
-
-The `ai/` package is now the single AI implementation used by `bloom-backend`.
-The React/TypeScript Bloom knowledge base from the separate Bloom ZIP is kept at
-`ai/knowledge/bloom_knowledge_base.ts` and is included in the Gemini system prompt.
-The existing CASSIOPIA browser guide calls `http://localhost:8000/ai/chat`, which
-is now connected to that shared AI package. The API does not save chat messages.
-
-### Run the merged project
-
-1. Open a terminal in `bloom-backend/`.
-2. Create and activate a Python virtual environment.
-3. Install dependencies: `pip install -r requirements.txt`.
-4. Copy `../ai/.env.example` to `../ai/.env` and add your own `GEMINI_API_KEY`.
-5. Start the API from the project root with:
-   `uvicorn app.main:app --reload --app-dir bloom-backend --port 8000`
-6. Open `Frontend/index.html` with a local web server (recommended), or use the
-   frontend server instructions in `Frontend/frontend_README.md`.
-
-The frontend's `Frontend/js/config.js` already points to `http://localhost:8000`.
-Without a Gemini key the API returns the safe built-in fallback, not live AI.
->>>>>>> origin/master
