@@ -52,7 +52,7 @@ Bloom works in four steps:
 ## ✨ Key Features
 
 | Area | Feature |
-|---|---|---|
+|---|---|
 | **Safety** | Disguised period tracker |
 | | Hidden tap + passcode ("bloom") |
 | | Duress passcode (opens a harmless fake view) | 
